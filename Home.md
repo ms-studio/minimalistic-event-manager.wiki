@@ -5,6 +5,7 @@ Purpose:
 How to use it in your theme:
 
 Code examples:
+
 1. [[Basic usage]]
 1. [[Classic date display]]
 1. [[Query for events]]
