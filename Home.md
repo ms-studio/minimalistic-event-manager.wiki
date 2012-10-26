@@ -41,5 +41,5 @@ If you aren't sure how to achieve this, this wiki will provide a collection of e
 
 ## Miscellaneous links:
 
-* [plugin spec](http://ms-studio.net/2012/notes/minimalistic-event-management-for-wp/) - the original concept.
-* [Dream Production](http://dreamproduction.net/) - the guys who coded the initial release.
+* [plugin spec](http://ms-studio.net/2012/notes/minimalistic-event-management-for-wp/) - the initial concept draft.
+* [Dream Production](http://dreamproduction.net/) - the WP hackers who coded the initial release.
