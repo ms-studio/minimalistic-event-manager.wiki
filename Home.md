@@ -27,18 +27,19 @@ Technically, the MEM plugin stores the dates as ordinary Custom Fields, in a "ma
 
 # What the plugin doesn't do
 
-The MEM plugin works as a simple interface for entering those dates into custom fields, but it won't do anything on the public side of your theme. It's up to you to decide how to display the dates, and you will have to edit your theme files for that.
+The MEM plugin works as a simple interface for entering those dates into custom fields, but it _won't_ do anything on _the public side_ of your theme. What happens with the dates on the public side is entirely up to you. You must decide how to display the dates, and you will have to edit your theme files for that.
 
-This wiki will provide a collection of examples to get you started.
+If you aren't sure how to achieve this, this wiki will provide a collection of examples to get you started.
 
-Code examples:
+## Code examples:
 
 1. [[Basic usage]]
 1. [[Classic date display]]
 1. [[Query for events]]
 1. [[Display of repeating events]]
+1. [[Output events in iCalendar format]]
 
-Miscellaneous links:
+## Miscellaneous links:
 
 * [plugin spec](http://ms-studio.net/2012/notes/minimalistic-event-management-for-wp/) - the original concept.
 * [Dream Production](http://dreamproduction.net/) - the guys who coded the initial release.
