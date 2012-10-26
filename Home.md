@@ -7,9 +7,11 @@ This plugin (MEM or Minimalistic Event Manager) is intended for theme authors an
 ## Basic functionality
 
 The plugin offers the following functionality:
-* Dates can be attached to **any post type**: Posts, Pages, Custom Post Types... (optionally, they can be restricted to specific content types).
-* Dates can be of three types: _start dates, end dates, repeating dates_.
-* There is no mandatory date format: _Time_, _Day_, and _Month_ are optional. An event date could be "January 1969", or just "1969". We are referring to them as event dates, but it could be anything - publication dates, product release dates, birth dates...
+* **Dates** can be attached to **any post type**: Posts, Pages, Custom Post Types... (optionally, they can be restricted to specific content types).
+* **Dates** can be of three types: **start dates**, **end dates**, **repeating dates**.
+* There is no mandatory date format: _Time_, _Day_, and _Month_ are optional. An event date could be "January 1969", or just "1969". 
+
+Note: we are calling them _event dates_, but it can be any type of date - publication dates, product release dates, birth dates...
 
 ## Technical implementation
 
