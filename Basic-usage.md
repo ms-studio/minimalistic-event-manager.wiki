@@ -23,7 +23,7 @@ $mem_end_date = get_post_meta($post->ID, '_mem_end_date', true);
 ?>
 ```
 
-## Displaying the start and end date
+## Displaying the start and end dates
 
 Until now, our code doesn't output anything yet. A first step for making our fields visible would be something like this:
 
@@ -51,6 +51,8 @@ Pretty similar, but we have to work with an **array**, since that field can hold
 $mem_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);
 ?>
 ```
+
+## Displaying the repeat dates
 
 In order to display the result, we can do something like this:
 ```php
@@ -88,6 +90,8 @@ if ($mem_repeats) {
 }
 ?>
 ```
+If we apply the sample code above, here is how the result looks like:
+
 
 ## Notes and references
 
