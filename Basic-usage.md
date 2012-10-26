@@ -53,39 +53,40 @@ $mem_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);
 ```
 
 In order to display the result, we can do something like this:
-
 ```php
+<?php
 if ($mem_repeats) {
-	?><div class="date-repeats">
-	This event repeats <?php
+  ?><div class="date-repeats">
+  This event repeats <?php
 	
-	$nr_of_repeats = count($mem_repeats);
-	$repeat_counter = 1;
-	sort($mem_repeats);
+  $nr_of_repeats = count($mem_repeats);
+  $repeat_counter = 1;
+  sort($mem_repeats);
 	
-	foreach($mem_repeats as $date_repeat) {
-				// echo $date_repeat;
+  foreach($mem_repeats as $date_repeat) {
 				
-			if ($nr_of_repeats == 1) {
-				echo 'on ';
-			} else if ($nr_of_repeats > 1) {
+    if ($nr_of_repeats == 1) {
+      echo 'on ';
+    } else if ($nr_of_repeats > 1) {
 				
-				if ($repeat_counter == 1) {
-					echo 'on ';
-				} else if ($repeat_counter == $nr_of_repeats ) {
-					// (last item)
-					echo ' and ';
-				} else {
-					echo ', ';
-				}
-			}
+      if ($repeat_counter == 1) {
+        // the first item
+        echo 'on ';
+      } else if ($repeat_counter == $nr_of_repeats ) {
+        // the last item
+        echo ' and ';
+      } else {
+        echo ', ';
+      }
+    }
 				
-		echo $date_repeat;
+    echo $date_repeat;
 
-		$repeat_counter++; // increment by one
-		}     	
-		?>.</div><?php
-	}
+    $repeat_counter++; // increment by one
+    }     	
+  ?>.</div><?php
+}
+?>
 ```
 
 ## Notes and references
