@@ -23,14 +23,71 @@ $mem_end_date = get_post_meta($post->ID, '_mem_end_date', true);
 ?>
 ```
 
+## Displaying the start and end date
+
+Until now, our code doesn't output anything yet. A first step for making our fields visible would be something like this:
+
+```php
+<?php
+if ($mem_start_date !== "" ) {
+  echo '<p>start date: '.$mem_start_date.'</p>';
+}
+if ($mem_end_date !== "" ) {
+  echo '<p>end date: '.$mem_end_date.'</p>';
+}
+?>
+```
+
+Assuming that you are adding the dates to posts, you would place this code in your `single.php` file (of course this depends of your theme's architecture).
+
+Once you get this working, you can start to tweak the formatting of the dates.
+
 ## Testing for repeat dates
 
-Pretty similar, but we have to ouptut an **array**, since that field can hold several items :
+Pretty similar, but we have to work with an **array**, since that field can hold several items :
 
 ```php
 <?php
 $mem_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);
 ?>
 ```
+
+In order to display the result, we can do something like this:
+
+```php
+if ($mem_repeats) {
+	?><div class="date-repeats">
+	This event repeats <?php
+	
+	$nr_of_repeats = count($mem_repeats);
+	$repeat_counter = 1;
+	sort($mem_repeats);
+	
+	foreach($mem_repeats as $date_repeat) {
+				// echo $date_repeat;
+				
+			if ($nr_of_repeats == 1) {
+				echo 'on ';
+			} else if ($nr_of_repeats > 1) {
+				
+				if ($repeat_counter == 1) {
+					echo 'on ';
+				} else if ($repeat_counter == $nr_of_repeats ) {
+					// (last item)
+					echo ' and ';
+				} else {
+					echo ', ';
+				}
+			}
+				
+		echo $date_repeat;
+
+		$repeat_counter++; // increment by one
+		}     	
+		?>.</div><?php
+	}
+```
+
+## Notes and references
 
 The `get_post_meta` function is [fully documented in the Codex](http://codex.wordpress.org/Function_Reference/get_post_meta).
