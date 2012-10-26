@@ -4,17 +4,21 @@ Welcome to the **minimalistic event manager** plugin wiki! Let's get started.
 
 This plugin (MEM for Minimalistic Event Manager) is intended for theme authors and developers, who want a **simple, robust and flexible** solution for managing **event dates**.
 
+## Basic functionality
+
 The plugin offers the following functionality:
 * Dates can be attached to **any post type**: Posts, Pages, Custom Post Types... (optionally, they can be restricted to specific content types).
 * Dates can be of three types: _start dates, end dates, repeating dates_.
 * There is no mandatory date format: _Time_, _Day_, and _Month_ are optional. An event date could be "January 1969", or just "1969". 
 
-Technically, the MEM plugin stores the dates as ordinary WordPress Custom Fields, in a machine-readable format (such as "2012-01-1969 13:37"). This gives you absolute freedom for displaying your events in your theme:
+## Technical implementation
+
+Technically, the MEM plugin stores the dates as ordinary Custom Fields, in a "machine-readable" format (such as "2012-01-1969 13:37"). This gives you absolute freedom for displaying your events in your theme:
 
 * You can query for specific date ranges by using the `meta_key / meta_compare` parameters. 
 * You can use the php `date` function to display the date in any possible manner (or `date_i18n` to localize it properly).
 
-Other details:
+## Other details
 
 * The plugin uses the generic WordPress date picker (same as for the post publication date). 
 * The plugin comes with a .po file, so it can be easily localized into your language.
