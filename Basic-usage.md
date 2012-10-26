@@ -92,6 +92,7 @@ if ($mem_repeats) {
 ```
 If we apply the sample code above, here is how the result looks like:
 
+![title](http://ms-studio.net/files/mem/display-date-fields.png)
 
 ## Notes and references
 
