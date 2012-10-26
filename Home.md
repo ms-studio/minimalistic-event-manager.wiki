@@ -9,9 +9,7 @@ The plugin offers the following functionality:
 * Dates can be of three types: _start dates, end dates, repeating dates_.
 * There is no mandatory date format: _Time_, _Day_, and _Month_ are optional. An event date could be "January 1969", or just "1969". 
 
-Technically, the MEM plugin stores the dates as ordinary WordPress Custom Fields, in a machine-readable format (such as "2012-01-1969 13:37"). This gives you absolute freedom for displaying your events in your theme. 
-
-Most importantly:
+Technically, the MEM plugin stores the dates as ordinary WordPress Custom Fields, in a machine-readable format (such as "2012-01-1969 13:37"). This gives you absolute freedom for displaying your events in your theme:
 
 * You can query for specific date ranges by using the `meta_key / meta_compare` parameters. 
 * You can use the php `date` function to display the date in any possible manner (or `date_i18n` to localize it properly).
