@@ -1,8 +1,8 @@
-Welcome to the **minimalistic event manager** plugin wiki! Let's get started.
+Welcome to the **Minimalistic Event Manager** plugin wiki! Let's get started.
 
 # What the plugin does
 
-This plugin (MEM for Minimalistic Event Manager) is intended for theme authors and developers, who want a **simple, robust and flexible** solution for managing **event dates**.
+This plugin (MEM or Minimalistic Event Manager) is intended for theme authors and developers, who want a **simple, robust and flexible** solution for managing **event dates**.
 
 ## Basic functionality
 
