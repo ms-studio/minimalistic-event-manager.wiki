@@ -11,7 +11,7 @@ The plugin offers the following functionality:
 * **Dates** can be of three types: **start dates**, **end dates**, **repeating dates**.
 * There is no mandatory date format: _Time_, _Day_, and _Month_ are optional. An event date could be "January 1969", or just "1969". 
 
-Note: we are calling them _event dates_, but it can be any type of date - publication dates, product release dates, birth dates...
+**Note:** we are talking about _event dates_, but it could be any type of date - publication dates, product release dates, birth dates...
 
 ## Technical implementation
 
