@@ -2,7 +2,7 @@ Welcome to the **minimalistic event manager** plugin wiki! Let's get started.
 
 # What the plugin does
 
-This plugin (MEM for Minimalistic Event Manager) is intended for theme authors and developers, who want a simple solution for managing event dates.
+This plugin (MEM for Minimalistic Event Manager) is intended for theme authors and developers, who want a **simple, robust and flexible** solution for managing **event dates**.
 
 The plugin offers the following functionality:
 * Dates can be attached to **any post type**: Posts, Pages, Custom Post Types... (optionally, they can be restricted to specific content types).
