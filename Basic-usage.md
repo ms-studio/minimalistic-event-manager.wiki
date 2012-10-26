@@ -14,5 +14,22 @@ A few things to remember:
 - The **Start Date** is **mandatory**: the **End Date** or **Repeat Date** cannot be saved if there is no Start Date.
 - We can have only one **Start Date** and one **End Date**, but we can have an unlimited number of **Repeat Dates**.
 
-Testing for repeat dates:
-`$date_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);`
+So this is how we can test for the **start** and **end date** Custom Fields:
+
+```php
+<?php
+$date_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);
+?>
+```
+
+## Testing for repeat dates
+
+Pretty similar, but we have to ouptut an array, since there can be several items:
+
+```php
+<?php
+$date_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);
+?>
+```
+
+The `get_post_meta` function is [fully documented in the Codex](http://codex.wordpress.org/Function_Reference/get_post_meta).
