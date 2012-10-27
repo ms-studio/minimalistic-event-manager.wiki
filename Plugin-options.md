@@ -24,7 +24,7 @@ If the **full** mode is set (as per default), the interface shows the dropdown m
 If the **alpha** mode is set, the interface will show a single entry field, that will accept any text string. It won't apply any input validation or error correction, it just saves the strings as they are entered.
 
 This can be practical if you want to use some very special date format. If you are a paleology research institute, you can enter dates like this: -- start : 199.6 million years ago - end : 145.5 million years ago --
-and filter those dates with their own method. The "alpha" mode leaves it totally open.
+provided that you set up your theme to filter those dates with your own method. The "alpha" mode leaves it totally open.
 
 ## References
 
