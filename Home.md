@@ -33,10 +33,8 @@ If you aren't sure how to achieve this, this wiki will provide a collection of e
 
 ## Code examples:
 
-1. [[Basic usage]]
-1. [[Classic date display]]
+1. [[Basic usage : showing the dates in your theme]]
 1. [[Query for events]]
-1. [[Display of repeating events]]
 1. [[Output events in iCalendar format]]
 
 ## Miscellaneous links:
