@@ -20,6 +20,15 @@ Technically, the MEM plugin stores the dates as ordinary Custom Fields, in a "ma
 * You can query for specific date ranges by using the `meta_key / meta_compare` parameters. 
 * You can use the php `date` function to display the date in any possible manner (or `date_i18n` to localize it properly).
 
+## Plugin options
+
+The plugin has two settings that can be modified with a few lines in your functions.php file:
+
+* You can limit it to specific post types. 
+* You can use an "alpha" mode, which means that you won't have the dropdown menus, just a blank input field for each date. This can be useful if you prefer to enter 2012-01-31 strings manually rather using the dropdown, or if you need to enter dates that don't fit the predefined format.
+
+See [[plugin options]] for the full instructions.
+
 ## Other details
 
 * The plugin uses the generic WordPress date picker (same as for the post publication date). 
