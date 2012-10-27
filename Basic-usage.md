@@ -55,7 +55,7 @@ $mem_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);
 
 ## Displaying the repeat dates
 
-In order to display the result, we will loop through our array. In order to make the output more readable, the code below adds the words "on", "and", and commas as separators.
+In order to display the result, we will loop through our array. In order to make the output more readable, the code below adds the words "on", "and", and commas as separators. We also use the `sort()` function, wich puts the content of the array into chronological order. 
 
 ```php
 <?php
@@ -96,6 +96,8 @@ If we apply the sample code above, here is how the result looks like:
 
 ![title](http://ms-studio.net/files/mem/display-date-fields.png)
 
+As you see, we haven't been formatting the dates so far, so we see the raw output of our custom fields. So, lets move towards the next step...
+
 ## Notes and references
 
-The `get_post_meta` function is [fully documented in the Codex](http://codex.wordpress.org/Function_Reference/get_post_meta).
+The `get_post_meta` function is [documented in the Codex](http://codex.wordpress.org/Function_Reference/get_post_meta).
