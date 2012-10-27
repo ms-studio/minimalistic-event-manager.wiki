@@ -2,7 +2,7 @@ The MEM plugin performs the following input validation:
 
 * The number of the day cannot be larger than 31.
 * The year must be between 1000 and 9999.
-* For the time, hours must be between 00 and 23, Minutes between 00 and 59.
+* Hours must be between 00 and 23, Minutes between 00 and 59.
 
 Auto-correction is applied if the user enters only the hours, but not the minutes. In this case, the minutes field is populated with "00" upon save.
 
