@@ -11,10 +11,11 @@ The first thing we need to do, is to check for the presence of our **custom fiel
 Those names are hardcoded into the plugin, so they won't ever change (unless you edit the plugin files). They begin with an underscore, so they won't show up in your ordinary custom fields dropdown menu.
 
 A few things to remember: 
-- The **start date** is **mandatory**: the **end date** or **repeat date** cannot be saved if there is no **start date**.
+
+- The **start date** is mandatory: the **end date** or **repeat date** cannot be saved if there is no **start date**.
 - We can have only one **start date** and one **end date**, but we can have an unlimited number of **repeat dates**.
 
-So this is how we can test for the **start** and **end date** custom fields:
+This is how we can test for the **start** and **end date** custom fields:
 
 ```php
 <?php
@@ -44,7 +45,7 @@ Once you get this working, you can start to tweak the formatting of the dates.
 
 ## Testing for repeat dates
 
-Pretty similar, but we have to work with an **array**, since that field can hold several items :
+It's very similar to the previous case, but we have to work with an **array**, since that field can hold several date entries :
 
 ```php
 <?php
@@ -54,7 +55,8 @@ $mem_repeats = get_post_meta($post->ID, '_mem_repeat_date', false);
 
 ## Displaying the repeat dates
 
-In order to display the result, we can do something like this:
+In order to display the result, we will loop through our array. In order to make the output more readable, the code below adds the words "on", "and", and commas as separators.
+
 ```php
 <?php
 if ($mem_repeats) {
