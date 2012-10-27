@@ -13,7 +13,7 @@ add_action( 'mem_init', 'my_mem_settings' );
 
 The first option - in our example above, it's the `array( 'post', 'page', 'event' )` part - allows you to limit the plugin to specific post types. This parameter accepts an array of post types, or an array with "all" as the only value.
 
-In our example, the MEM metabox would show up only for Posts, Pages, and a Custom Post Type named "event" - it wouldn't appear on other custom post types.
+In our example, the MEM metabox would show up only for posts, pages, and a custom post type named "event" - it wouldn't appear on other custom post types.
 
 ## 2. Alpha mode vs. Regular mode
 
