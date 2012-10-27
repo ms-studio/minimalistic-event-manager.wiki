@@ -15,7 +15,7 @@ The plugin offers the following functionality:
 
 ## Technical implementation
 
-Technically, the MEM plugin stores the dates as ordinary Custom Fields, in a "machine-readable" format (such as "2012-01-31 13:37"). This gives you absolute freedom for displaying your events in your theme:
+Technically, the MEM plugin stores the dates as ordinary Custom Fields, in a "machine-readable" format (such as "2012-11-23 13:37"). This gives you absolute freedom for displaying your events in your theme:
 
 * You can query for specific date ranges by using the `meta_key / meta_compare` parameters. 
 * You can use the php `date` function to display the date in any possible manner (or `date_i18n` to localize it properly).
