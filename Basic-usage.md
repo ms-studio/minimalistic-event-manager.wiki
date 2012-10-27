@@ -4,9 +4,9 @@ This article will teach you a couple of useful WordPress and php functions that 
 
 The first thing we need to do, is to check for the presence of our **custom fields**. For that, we need to remember how our custom fields are named:
 
-* `_mem_start_date` contains the Start Date.
-* `_mem_end_date` contains the End Date.
-* `_mem_repeat_date` contains the Repeat Dates.
+* `_mem_start_date` contains the **start date**.
+* `_mem_end_date` contains the **end date**.
+* `_mem_repeat_date` contains the **repeat dates**.
 
 Those names are hardcoded into the plugin, so they won't ever change (unless you edit the plugin files). They begin with an underscore, so they won't show up in your ordinary custom fields dropdown menu.
 
