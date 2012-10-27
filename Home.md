@@ -33,6 +33,7 @@ See [[plugin options]] for the full instructions.
 
 * The plugin uses the generic WordPress date picker (same as for the post publication date). 
 * The plugin comes with a .po file, so it can be easily localized into your language.
+* The saving of the fields is ajaxified (just like the normal custom fields), so the dates are saved immediately, you don't even need to update the post.
 
 # What the plugin doesn't do
 
