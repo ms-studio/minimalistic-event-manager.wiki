@@ -26,6 +26,9 @@ If the **alpha** mode is set, the interface will show a single entry field, that
 This can be practical if you want to use some very special date format. If you are a paleology research institute, you can enter dates like this: -- start : 199.6 million years ago - end : 145.5 million years ago --
 provided that you set up your theme to filter those dates with your own method. The "alpha" mode leaves it totally open.
 
+## 3. PS
+You don't have to name the function `my_mem_settings`, you can call it however you like. But don't change `mem_init` and `mem_plugin_settings`.
+
 ## References
 
 For more information about the `functions.php` file in WordPress, [refer to the Codex](http://codex.wordpress.org/Functions_File_Explained).
