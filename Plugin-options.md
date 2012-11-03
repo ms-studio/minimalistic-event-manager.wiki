@@ -28,7 +28,7 @@ This can be practical if you want to use some very special date format. If you a
 * start : 199.6 million years ago
 * end : 145.5 million years ago
 
-...provided that you set up your theme to filter those dates with your own method. The "alpha" mode leaves it totally open.
+But of course, you will have to make sure that your WordPress theme parses and displays those dates according to your needs. The "alpha" mode leaves it totally open.
 
 ## 3. PS
 You don't have to name the function `my_mem_settings`, you can call it however you like. But don't change `mem_init` and `mem_plugin_settings`.
