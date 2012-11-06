@@ -24,5 +24,5 @@ For option 2, this is a deep change and forces you to take some other decisions:
 How do you treat posts without event date?
 
 * Option 2.1: you don't display them at all in the archives.
-* Option 2.2: you display them after the posts that have event dates (you will need to use a second loop).
+* Option 2.2: you display them _after_ the posts that have event dates (you will need to use a second loop).
 * Option 2.3: you display everything, with an order based on the event date and/or the publishing date. This will be the most complex scenario: you have to run two loops, feed the results into an array, sort the array, then output everything.
