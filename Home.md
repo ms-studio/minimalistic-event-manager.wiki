@@ -27,7 +27,7 @@ The plugin has two settings that can be modified with a few lines in your functi
 * You can limit it to specific post types. 
 * You can use an "alpha" mode, which means that you won't have the dropdown menus, just a blank input field for each date. This can be useful if you prefer to enter 2012-01-31 strings manually rather using the dropdown, or if you need to enter dates that don't fit the predefined format.
 
-See [[plugin options]] for the full instructions.
+See the [[plugin options]] page for the full instructions.
 
 ## Other details
 
@@ -40,6 +40,10 @@ See [[plugin options]] for the full instructions.
 The MEM plugin works as a simple interface for entering those dates into custom fields, but it _won't_ do anything on _the public side_ of your theme. What happens with the dates on the public side is entirely up to you. You must decide how to display the dates, and you will have to edit your theme files for that.
 
 If you aren't sure how to achieve this, this wiki will provide a collection of examples to get you started.
+
+## Usage:
+
+1. [[Implementation strategy]]
 
 ## Code examples:
 
