@@ -1,21 +1,25 @@
-Before you begin with modifying your theme's code, you have to define how you want to use the MEM plugin on your site.
+Before you begin with modifying your theme's code, you have to define how you want to use the MEM plugin on your site. This will determine how deeply you need to modify your theme.
 
-You need to ask yourself the following questions:
+Here are a few points you need to clarify.
 
-Where do you want events to be visible:
+## Visibility of event dates ##
+
+Where do you want your events to be visible:
 
 * On the individual posts?
 * On the front page?
 * On the archive pages (categories, tags, years...)?
+* In the RSS feed?
+* In the .icalendar feed?
 
 ## Handling Archives ##
-How should the listing order be affected?
-Should the order be determined by the publication date, or by the event date?
 
-* Option 1: you keep the standard WP way, listing your posts by publication date.
-* Option 2: you change the listing order, so that you use the event date instead.
+How should the listing order of the archives be affected? Should the order be determined by the publication date (default WP behavior), or by the event date?
 
-For option 2, this is a profound change and forces you to take some other decisions:
+* Option 1: you can keep the standard WP way, listing your posts by publication date.
+* Option 2: you have to change the listing order, so that you use the event date instead.
+
+For option 2, this is a deep change and forces you to take some other decisions:
 
 How do you treat posts without event date?
 
