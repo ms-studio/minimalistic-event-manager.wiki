@@ -1,5 +1,3 @@
-Welcome to the **Minimalistic Event Manager** plugin wiki! Let's get started.
-
 # What the plugin does
 
 This plugin (MEM or Minimalistic Event Manager) is intended for theme authors and developers, who want a **simple, robust and flexible** solution for managing **event dates**.
@@ -47,7 +45,7 @@ If you aren't sure how to achieve this, this wiki will provide a collection of e
 
 ## Code examples:
 
-1. [[Basic usage : showing the dates in your theme]]
+1. [[Displaying the dates in your theme]]
 1. [[Query for events]]
 1. [[Output events in iCalendar format]]
 
