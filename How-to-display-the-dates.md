@@ -100,6 +100,14 @@ As you see, we haven't been formatting the dates so far, so we see the raw outpu
 
 ## Formatting the dates
 
+Note: this part of the wiki isn't written yet. In the meantime, help yourself with this documentation:
+
+http://php.net/manual/en/function.date.php
+
+Or if you want your dates localized, use this one:
+
+http://codex.wordpress.org/Function_Reference/date_i18n
+
 ## Notes and references
 
 The `get_post_meta` function is [documented in the Codex](http://codex.wordpress.org/Function_Reference/get_post_meta).
