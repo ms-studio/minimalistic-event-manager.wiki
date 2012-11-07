@@ -27,7 +27,73 @@ $query = new WP_Query( $args );
 
 It's important to note that the (default) field type of the comparison string is CHAR, not NUMERIC. So the sorting is strictly alphabetic. And that’s exactly what we want, since our date strings - with hyphens and colons - aren’t strictly numeric.
 
-Also note that we defined the end string as '2012-03-32'. If we defined it as '2012-03-31', our filter would not retain a date string like "2012-03-31 20:00". So putting '32' as the day is a shortcut for including anything fits into the '2012-03' range. We could just as well write '2012-03-31 23:59', or '2012-03-99' -- the output would be the same.
+Also note that we defined the end string as '2012-03-32'. If we defined it as '2012-03-31', our filter would not retain a date string like "2012-03-31 20:00". Therefore, putting '32' as the day is a shortcut for including anything fits into the '2012-03' range. We could also write '2012-03-31 23:59', or '2012-03-99' – both will work fine, the output will be the same.
+
+## Example 2: a relative time range (relative to post) ##
+
+Our second example: we want to display events that are _following the current post_. 
+
+The result will be quite similar to the "previous/next" posts of a classic blog navigation, but taking in consideration the **event date** rather than the publishing date.
+
+We will proceed in two steps. First, we have to check if the current post has an event date, and retrieve it. For that, we use the code explained on the [[how to display the dates]] page:
+
+```php
+<?php
+$orig_start_date = get_post_meta($post->ID, '_mem_start_date', true);
+?>
+```
+
+Once we have that string (the start date), we can create a new query that will look for the next event, using the "greather than" comparison:
+
+```php
+<?php
+// test if we have a date
+if ($orig_start_date !== "" ) {
+	
+// the next event
+    
+$meta_query = new WP_Query( array(
+  'meta_key' => '_mem_start_date',
+  'meta_value' => $orig_start_date,
+  'meta_compare' => '>',
+  'orderby'  => 'meta_value',
+  'order'  => 'ASC',
+  'posts_per_page' => 1, // how many posts ?
+));
+  
+if ( $meta_query->have_posts() ) :
+// YES, we have something ...
+
+  ?>
+  <div>
+  <h1>&rarr; Next event:</h1>
+  <?php
+  while( $meta_query->have_posts() ) : $meta_query->the_post(); ?>
+			  
+    <h2><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
+    <?php
+	include( TEMPLATEPATH . '/inc/event-date.php' );
+	  if ($event_date != '') {
+	    echo '<div class="event-date-box">';
+	    echo $event_date;
+	    echo "</div>";
+          }
+			
+  endwhile; 
+  echo '</div>';
+ wp_reset_postdata();
+endif; 
+?>
+```
+
+Notes: 
+
+* This example includes some markup, replace it with your own.
+* The renderding of the event date is carried out in another file, '/inc/event-date.php'. Handle this as you like, but we think it's a good idea to use an include for that.
+
+## Example 3: another relative time range (relative to NOW) ##
+
+A third example: we want to display events that are occurring in a time range that isn't relative to some post content, but relative to the _real_ time (from a more technical perspective, it will be the _server time_).
 
 ## References 
 
