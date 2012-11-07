@@ -45,46 +45,7 @@ $orig_start_date = get_post_meta($post->ID, '_mem_start_date', true);
 
 Once we have that string (the start date), we can create a new query that will look for the next event, using the "greather than" comparison:
 
-```php
-<?php
-// test if we have a date
-if ($orig_start_date !== "" ) {
-	
-// the next event
-    
-$meta_query = new WP_Query( array(
-  'meta_key' => '_mem_start_date',
-  'meta_value' => $orig_start_date,
-  'meta_compare' => '>',
-  'orderby'  => 'meta_value',
-  'order'  => 'ASC',
-  'posts_per_page' => 1, // how many posts ?
-));
-  
-if ( $meta_query->have_posts() ) :
-// YES, we have something ...
-
-  ?>
-  <div>
-  <h1>&rarr; Next event:</h1>
-  <?php
-  while( $meta_query->have_posts() ) : $meta_query->the_post(); ?>
-			  
-    <h2><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
-    <?php
-	include( TEMPLATEPATH . '/inc/event-date.php' );
-	  if ($event_date != '') {
-	    echo '<div class="event-date-box">';
-	    echo $event_date;
-	    echo "</div>";
-          }
-			
-  endwhile; 
-  echo '</div>';
- wp_reset_postdata();
-endif; 
-?>
-```
+<script src="https://gist.github.com/4030755.js?file=mem-query-relative-1.php"></script>
 
 Notes: 
 
