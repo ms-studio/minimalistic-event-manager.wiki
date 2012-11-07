@@ -20,7 +20,7 @@ $args = array(
     )
   ),
   'orderby'  => 'meta_value',
-  'order'  => 'DESC', // newest first
+  'order'  => 'DESC', // DESC = newest first, ASC = oldest first
 );
 $query = new WP_Query( $args );
 
