@@ -41,13 +41,13 @@ If you aren't sure how to achieve this, this wiki will provide a collection of e
 
 ## Usage:
 
-1. [[Implementation strategy]]
+* [[Implementation strategy]]
 
 ## Code examples:
 
-1. [[Displaying the dates in your theme]]
-1. [[Query for events]]
-1. [[Output events in iCalendar format]]
+* [[Displaying the dates in your theme]]
+* [[Query for events]]
+* [[Output events in iCalendar format]]
 
 ## Miscellaneous links:
 * [Support forum](http://wordpress.org/support/plugin/minimalistic-event-manager) - the support forum on WordPress.org
