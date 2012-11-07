@@ -96,7 +96,9 @@ If we apply the sample code above, here is how the result looks like:
 
 ![title](http://ms-studio.net/files/mem/display-date-fields.png)
 
-As you see, we haven't been formatting the dates so far, so we see the raw output of our custom fields. So, lets move towards the next step...
+As you see, we haven't been formatting the dates so far, so we see the raw output of our custom fields. Now, lets move towards the next step...
+
+## Formatting the dates
 
 ## Notes and references
 
