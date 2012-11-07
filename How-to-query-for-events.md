@@ -88,7 +88,7 @@ Notes:
 
 ## Example 3: another relative time range (relative to NOW) ##
 
-A third example: we want to display events that are occurring in a time range that isn't relative to some post content, but relative to the _real_ time (from a more technical perspective, it will be the _server time_).
+A third example: we want to display events that are occurring in a time range that isn't relative to some post content, but relative to the _real_ time, the time of _today_ (from a more technical perspective, it will be the _server time_).
 
 ## References 
 
