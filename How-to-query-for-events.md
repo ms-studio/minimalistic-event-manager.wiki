@@ -84,7 +84,7 @@ endif;
 Notes: 
 
 * This example includes some markup, replace it with your own.
-* The renderding of the event date is carried out in another file, '/inc/event-date.php'. Handle this as you like, but we think it's a good idea to use an include for that.
+* The renderding of the event date is carried out in another file, '/inc/event-date.php'. Handle this as you like, but we think it's a good idea to use an include for that. See [[How to display the dates]] for details.
 
 ## Example 3: another relative time range (relative to NOW) ##
 
