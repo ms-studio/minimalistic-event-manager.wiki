@@ -45,8 +45,8 @@ If you aren't sure how to achieve this, this wiki will provide a collection of e
 
 ## Code examples:
 
-* [[Displaying the dates in your theme]]
-* [[Query for events]]
+* [[How to display the dates]]
+* [[How to query for events]]
 * [[Output events in iCalendar format]]
 
 ## Miscellaneous links:
