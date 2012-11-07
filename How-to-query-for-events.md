@@ -19,6 +19,8 @@ $args = array(
       'compare' => 'BETWEEN'
     )
   ),
+  'orderby'  => 'meta_value',
+  'order'  => 'DESC', // newest first
 );
 $query = new WP_Query( $args );
 
