@@ -56,8 +56,6 @@ $meta_query = new WP_Query( array(
   'meta_key' => '_mem_start_date',
   'meta_value' => $orig_start_date,
   'meta_compare' => '>',
-  'orderby'  => 'meta_value',
-  'order'  => 'ASC',
   'posts_per_page' => 1, // how many posts ?
 ));
   
