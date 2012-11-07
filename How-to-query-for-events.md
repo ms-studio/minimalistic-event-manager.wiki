@@ -4,7 +4,7 @@ Let's start with a simple example.
 
 We want to look for dates from a fixed time range, such as: 
 
-* all the posts with a **start date** ranging from January to March 2012.
+* All the posts with a **start date** ranging from January to March 2012.
 
 Here is how that query would look like:
 
@@ -33,7 +33,9 @@ You may wonder why we defined the **end value** as '2012-03-32'. If we defined i
 
 ## Example 2: a relative time range (relative to post) ##
 
-Our second example: we want to display events that are _following the current post_. 
+Our second example: 
+
+* We want to display the event that is _following the current post_. 
 
 The result will be quite similar to the "previous/next" posts of a classic blog navigation, but taking in consideration the **event date** rather than the publishing date.
 
@@ -45,7 +47,7 @@ $orig_start_date = get_post_meta($post->ID, '_mem_start_date', true);
 ?>
 ```
 
-Once we have that string (the start date), we can create a new query that will look for the next event, using the "greather than" comparison:
+The second step: once we have our string (the start date), we create a new query that will search for the next event, using the "greather than" comparison:
 
 ```php
 <?php
@@ -85,8 +87,8 @@ endif;
 
 Notes: 
 
-* This example includes some markup, replace it with your own.
-* The renderding of the event date is carried out in another file, '/inc/event-date.php'. Handle this as you like, but we think it's a good idea to use an include for that. See [[How to display the dates]] for details.
+* This example includes some markup, you should replace it with your own.
+* The renderding of the event date is carried out in another file, '/inc/event-date.php'. Handle this as you like, but we think it’s good practice to use an include for that. See [[How to display the dates]] for details.
 
 ## Example 3: another relative time range (relative to the _now_) ##
 
