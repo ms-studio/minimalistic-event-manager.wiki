@@ -13,7 +13,7 @@ $args = array(
   'meta_query' => array(
     array(
       'key' => '_mem_start_date',
-      'value' => array( '2012-01', '2012-03' ),
+      'value' => array( '2012-01', '2012-03-32' ),
       'compare' => 'BETWEEN'
     )
   ),
