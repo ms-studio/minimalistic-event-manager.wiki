@@ -56,13 +56,10 @@ $meta_query = new WP_Query( array(
   'meta_key' => '_mem_start_date',
   'meta_value' => $orig_start_date,
   'meta_compare' => '>',
-  'posts_per_page' => 1, // how many posts ?
+  'posts_per_page' => 1,
 ));
   
-if ( $meta_query->have_posts() ) :
-// YES, we have something ...
-
-  ?>
+if ( $meta_query->have_posts() ) : ?>
   <div>
   <h1>&rarr; Next event:</h1>
   <?php
