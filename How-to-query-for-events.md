@@ -146,6 +146,8 @@ if ( $the_query->have_posts() ) :
 <?php endif; ?>
 ```
 
+**Note:** In this example, we are only testing the *start date*. Depending of your use case, you may want to test both *start date* and *end date*.
+
 ## References 
 
 About the Custom Field query paramaters:
