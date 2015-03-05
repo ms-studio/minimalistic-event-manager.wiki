@@ -4,7 +4,8 @@ It will return the current date (based on the time of your web server), as a php
 
 This is the code of the function:
 
-`function mem_date_of_today() {
+```php
+function mem_date_of_today() {
 
    // current year info
    $mem_current_year = date("Y");
@@ -24,4 +25,5 @@ This is the code of the function:
    
    return $mem_dates_array;
    
-}`
+}
+```
