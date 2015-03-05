@@ -100,9 +100,7 @@ Since version 1.0.5 of the plugin, it includes the function `mem_date_of_today()
 <?php
 
 // We define the current date, using the included function.
-$mem_today = mem_date_of_today(); 
-// Note: the result is an array, 
-// including $mem_today["unix"], $mem_today["iso"], etc.
+$mem_today = mem_date_of_today();
 
 // We set a limit for past events:				
 $mem_date_expiration = ( 2 * DAY_IN_SECONDS ); 
