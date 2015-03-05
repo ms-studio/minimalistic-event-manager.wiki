@@ -101,11 +101,13 @@ Since version 1.0.5 of the plugin, it includes the function `mem_date_of_today()
 
 // We define the current date, using the included function.
 $mem_today = mem_date_of_today(); 
-// Note: the result is an array, including $mem_today["unix"], $mem_today["iso"], etc.
+// Note: the result is an array, 
+// including $mem_today["unix"], $mem_today["iso"], etc.
 
 // We set a limit for past events:				
 $mem_date_expiration = ( 2 * DAY_IN_SECONDS ); 
-// Here we will display them up to 2 days after they occurred. Change that number according to your requirements.
+// Here we will display them up to 2 days after they occurred. 
+// Change that number according to your requirements.
 
 $mem_unix_limit = ( $mem_today["unix"] - $mem_date_expiration );
 $mem_age_limit = date_i18n( "Y-m-d", $mem_unix_limit);
@@ -131,8 +133,8 @@ if (have_posts()) :
   while (have_posts()) : the_post(); ?>
 
   <h2 <?php post_class() ?> >
-					
-  <a href="<?php the_permalink() ?>" rel="bookmark"><?php the_title(); ?></a></h2>
+  <a href="<?php the_permalink() ?>" rel="bookmark"><?php the_title(); ?></a>
+  </h2>
 
   <div class="post-excerpt">
   <?php the_excerpt(); ?>
