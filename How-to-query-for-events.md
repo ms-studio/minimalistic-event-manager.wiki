@@ -94,64 +94,55 @@ Notes:
 
 A third example: we want to display events that are occurring in a time range that isn't relative to some post, but relative to the _real_ time, the time of _today_ (from a more technical perspective, it will be the _server time_).
 
+Since version 1.0.5 of the plugin, it includes the function `mem_date_of_today()`, that will return an array, containing different representations of the current time.
+
 ```php
-<?php 		//The Query
+<?php
 
-				// Date range: 
-				// we could define + / - 3 months...
-				
-				global $nfo_unix_now; // = YYYY-mm-dd
-				
-				
-				$nfo_date_expiration =   ( 2 * DAY_IN_SECONDS ); // 2 jours
-				
-				$nfo_unix_limit = ( $nfo_unix_now - $nfo_date_expiration );
+// We define the current date, using the included function.
+$mem_today = mem_date_of_today(); 
+// Note: the result is an array, including $mem_today["unix"], $mem_today["iso"], etc.
 
-				$nfo_age_limit = date_i18n( "Y-m-d", $nfo_unix_limit);
+// We set a limit for past events:				
+$mem_date_expiration = ( 2 * DAY_IN_SECONDS ); 
+// Here we will display them up to 2 days after they occurred. Change that number according to your requirements.
 
-				global $wp_query;
-				$args = array_merge( $wp_query->query, array( 
-						'posts_per_page' => 5,
-						'meta_key' => '_mem_start_date',
-						'meta_value'	=> $nfo_age_limit,
-						'meta_compare'	=> '>=',
-						'orderby'  => 'meta_value',
-						'order'  => 'DESC',
+$mem_unix_limit = ( $mem_today["unix"] - $mem_date_expiration );
+$mem_age_limit = date_i18n( "Y-m-d", $mem_unix_limit);
+
+// Now, the custom query:
+global $wp_query;
+$args = array_merge( $wp_query->query, array( 
+  'posts_per_page' => 5,
+  'meta_key' => '_mem_start_date',
+  'meta_value'	=> $mem_age_limit,
+  'meta_compare'	=> '>=',
+  'orderby'  => 'meta_value',
+  'order'  => 'DESC',
+) );
 				
-				 ) );
-				
-				// query_posts('category_name=news,interviews&posts_per_page=5');
-				
-				query_posts( $args );
-				
-				$exclude_id = array();
-				// create an array to prevent stuff from appearing two times
-				
-				// cat 6 = news, 27 = interviews
-				if (have_posts()) : 
-				
-				?>
-				<h1>Current Events</h1>
+query_posts( $args );
+
+if (have_posts()) : 
+?>
+ <h1>Current Events</h1>
 <?php 
 
-				while (have_posts()) : the_post(); ?>
+  while (have_posts()) : the_post(); ?>
 
-					<h2 <?php post_class() ?> >
+  <h2 <?php post_class() ?> >
 					
-					<a href="<?php the_permalink() ?>" rel="bookmark"><?php the_title(); ?></a></h2>
+  <a href="<?php the_permalink() ?>" rel="bookmark"><?php the_title(); ?></a></h2>
 
-					<div class="format_text">
-					<?php the_excerpt(); ?>
-					</div><!--.format_text-->
-					
-					<?php
-					
-					// add ID into array
-					$exclude_id[] = get_the_ID();
-					
-					 ?>
-					
-<?php endwhile; ?>
+  <div class="post-excerpt">
+  <?php the_excerpt(); ?>
+  </div>
+				
+  <?php endwhile; ?>
+  <?php else : ?>		
+<?php endif; 
+wp_reset_postdata(); 
+?>
 ```
 
 ## References 
