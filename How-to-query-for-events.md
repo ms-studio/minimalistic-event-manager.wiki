@@ -113,8 +113,7 @@ $mem_unix_limit = ( $mem_today["unix"] - $mem_date_expiration );
 $mem_age_limit = date_i18n( "Y-m-d", $mem_unix_limit);
 
 // Now, the custom query:
-global $wp_query;
-$args = array_merge( $wp_query->query, array( 
+$args = array( 
   'posts_per_page' => 5,
   'meta_key' => '_mem_start_date',
   'meta_value'	=> $mem_age_limit,
@@ -123,17 +122,17 @@ $args = array_merge( $wp_query->query, array(
   'order'  => 'DESC',
 ) );
 				
-query_posts( $args );
+$query = new WP_Query( $args );
 
-if (have_posts()) : 
+if ( $the_query->have_posts() ) :
 ?>
  <h1>Current Events</h1>
 <?php 
 
-  while (have_posts()) : the_post(); ?>
+  while ( $the_query->have_posts() ) : $the_query->the_post(); ?>
 
   <h2 <?php post_class() ?> >
-  <a href="<?php the_permalink() ?>" rel="bookmark"><?php the_title(); ?></a>
+  <a href="<?php the_permalink() ?>"><?php the_title(); ?></a>
   </h2>
 
   <div class="post-excerpt">
@@ -141,10 +140,10 @@ if (have_posts()) :
   </div>
 				
   <?php endwhile; ?>
-  <?php else : ?>		
-<?php endif; 
-wp_reset_postdata(); 
-?>
+  <?php wp_reset_postdata(); ?>
+<?php else : ?>
+  <p><?php _e( 'No upcoming events.' ); ?></p>	
+<?php endif; ?>
 ```
 
 ## References 
