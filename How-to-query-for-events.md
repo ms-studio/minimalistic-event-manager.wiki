@@ -117,7 +117,7 @@ $args = array(
   'meta_value'  => $mem_age_limit,
   'meta_compare'    => '>=',
   'orderby'  => 'meta_value',
-  'order'  => 'DESC',
+  'order'  => 'ASC',
   'ignore_sticky_posts' => true
 );
 
