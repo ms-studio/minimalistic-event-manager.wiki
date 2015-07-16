@@ -115,13 +115,12 @@ $mem_date = mem_date_processing(
 
 // Second step: display the date
 if ($mem_date["start-iso"] !=="") { // show the event date
-    echo '<div class="event-date"><time itemprop="startDate" datetime="'. esc_attr($mem_date["start-iso"]) .'">';
+    echo '<div class="event-date">';
     echo $mem_date["date"];
-    echo '</time></div>';
+    echo '</div>';
 } else { // no event date? - show the publication date
-    ?><div class="pub-date">Posted on <time datetime="<?php the_time('Y-m-d')?>"><?php the_time('j F');
-    ?></time>
-    </div>
+    ?>
+    <div class="pub-date">Posted on <?php the_time('j F'); ?></div>
     <?php
 }
 ```
