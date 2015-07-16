@@ -52,4 +52,4 @@ If you aren't sure how to achieve this, this wiki will provide a collection of e
 ## Miscellaneous links:
 * [Support forum](http://wordpress.org/support/plugin/minimalistic-event-manager) - the support forum on WordPress.org
 * [Plugin spec](http://ms-studio.net/2012/notes/minimalistic-event-management-for-wp/) - the initial concept draft.
-* [Dream Production](http://dreamproduction.net/) - the WP hackers who coded the initial release.
+* [Dream Production](http://dreamproduction.net/) - the development team who wrote the plugin.
