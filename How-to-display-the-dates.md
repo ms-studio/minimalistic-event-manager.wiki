@@ -113,24 +113,19 @@ $mem_date = mem_date_processing(
     get_post_meta($post->ID, '_mem_end_date', true)
 );
 
-// the array $mem_date holds the following options:
-// date
-// date-short
-// date-basic
-// date-num
-
 if ($mem_date["start-iso"] !=="") { // show the event date
     echo '<div class="event-date"><time itemprop="startDate" datetime="'. esc_attr($mem_date["start-iso"]) .'">';
     echo $mem_date["date"];
     echo '</time></div>';
-} else { // show the publication date
-    ?>
-    <div class="pub-date">Posted on <time datetime="<?php the_time('Y-m-d')?>"><?php the_time('j F');
+} else { // no event date? - show the publication date
+    ?><div class="pub-date">Posted on <time datetime="<?php the_time('Y-m-d')?>"><?php the_time('j F');
     ?></time>
     </div>
     <?php
 }
 ```
+
+For a full explanation of the `mem_date_processing()` helper function, read [the full documentation](https://github.com/ms-studio/minimalistic-event-manager/wiki/Helper-functions#mem_date_processing).
 
 If this doesn't meet your needs in term of formatting, you can create your date display using the PHP date function. Help yourself with this documentation:
 
