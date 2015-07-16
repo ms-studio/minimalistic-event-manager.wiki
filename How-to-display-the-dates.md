@@ -113,6 +113,7 @@ $mem_date = mem_date_processing(
     get_post_meta($post->ID, '_mem_end_date', true)
 );
 
+// Second step: display the date
 if ($mem_date["start-iso"] !=="") { // show the event date
     echo '<div class="event-date"><time itemprop="startDate" datetime="'. esc_attr($mem_date["start-iso"]) .'">';
     echo $mem_date["date"];
@@ -125,9 +126,9 @@ if ($mem_date["start-iso"] !=="") { // show the event date
 }
 ```
 
-For a full explanation of the `mem_date_processing()` helper function, read [the full documentation](https://github.com/ms-studio/minimalistic-event-manager/wiki/Helper-functions#mem_date_processing).
+For a deeper look at the `mem_date_processing()` helper function, read [the full documentation](https://github.com/ms-studio/minimalistic-event-manager/wiki/Helper-functions#mem_date_processing).
 
-If this doesn't meet your needs in term of formatting, you can create your date display using the PHP date function. Help yourself with this documentation:
+If those "presets" doesn't meet your needs in term of formatting, you can create your own date display using the PHP date function. Help yourself with this documentation:
 
 http://php.net/manual/en/function.date.php
 
