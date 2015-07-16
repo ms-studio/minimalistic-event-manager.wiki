@@ -100,7 +100,39 @@ As you see, we haven't been formatting the dates so far, so we see the raw outpu
 
 ## Formatting the dates
 
-Note: this part of the wiki isn't written yet. In the meantime, help yourself with this documentation:
+With version 1.0.5 of the plugin, you can use an included function - `mem_date_processing()` - that provides some common ways of formatting your dates. 
+
+Here is a code example that could be used in your `single.php` template:
+
+```php
+
+// First, check if date fields are present.
+// This will return an array with formatted dates.
+$mem_date = mem_date_processing( 
+    get_post_meta($post->ID, '_mem_start_date', true) , 
+    get_post_meta($post->ID, '_mem_end_date', true)
+);
+
+// the array $mem_date holds the following options:
+// date
+// date-short
+// date-basic
+// date-num
+
+if ($mem_date["start-iso"] !=="") { // show the event date
+    echo '<div class="event-date"><time itemprop="startDate" datetime="'. esc_attr($mem_date["start-iso"]) .'">';
+    echo $mem_date["date"];
+    echo '</time></div>';
+} else { // show the publication date
+    ?>
+    <div class="pub-date">Posted on <time datetime="<?php the_time('Y-m-d')?>"><?php the_time('j F');
+    ?></time>
+    </div>
+    <?php
+}
+```
+
+If this doesn't meet your needs in term of formatting, you can create your date display using the PHP date function. Help yourself with this documentation:
 
 http://php.net/manual/en/function.date.php
 
