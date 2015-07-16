@@ -1,0 +1,44 @@
+The plugin provides two helper functions, that you can use when the plugin is activated:
+
+## mem_date_of_today()
+
+This function - [see the code here](https://github.com/ms-studio/minimalistic-event-manager/blob/master/functions/date-function.php#L12) - returns an array with current date information.
+
+### Keys returned by the function
+
+The following keys are returned by the array (let's assume in this example that the current date is July 16th 2015):
+
+* "today-now" => A human-readable format with time : date_i18n( "j F Y - H:i:s").
+* "today" => A human-readable format without the time ( "j F Y").
+* "iso" -  The date in ISO format: `2015-07-16`
+* "unix" - The equivalent Unix date representation, which looks like a long number.
+* "isoweek" - The number of the week in ISO format.
+* "current-year" - The current year : `2015`
+* "current-year-string" - Returns an ISO date string matching the *beginning* of the current year: "2015-01-01"
+* "current-year-end" - Returns an ISO date string matching the *end* of the current year: "2015-12-31 23:59"
+
+### Example of use
+
+This function is typically used if you want to query for some events relative to the current date.
+
+## mem_date_processing()
+
+This function can help you to create a human-readable format of the event date. It takes care of many different possibilities: event without end date, event with end date, start and end date happening on different years, different months, different years... It also accomodates the fact that dates can be fuzzy (day and month information not being mandatory).
+
+The function - [you can look at the code here](https://github.com/ms-studio/minimalistic-event-manager/blob/master/functions/date-function.php#L54) - returns an array holding a number of keys:
+
+* "date" => $event_date, // Jeudi 19 septembre 2013
+* "date-short" => $event_date_short,
+* "date-basic" => $event_date_basic,
+* "date-num" - numeric representation: 19.11.2013
+* "start-iso" => $start_date_iso,
+* "end-iso" => $end_date_iso,
+* "start-unix" => $unix_start,
+* "end-unix" => $unix_end,
+* "date-year" => The year (can be a range such as 2012-2013)
+* "start-year" => $start_year,
+* "end-year" => $end_year,
+* "is-future" => $event_is_future, // true or false
+* "is-ongoing" => $event_is_ongoing // true or false
+
+
