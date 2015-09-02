@@ -176,7 +176,7 @@ if ( $mem_date["is-future"] === true ) {
 }
 ```
 
-The `mem_date_processing()` includes two keys that you can use:
+The `mem_date_processing()` function includes two keys that you can use:
 
 - `$mem_date["is-future"]` = returns `true` if the *start date* is in the future.
 - `$mem_date["is-ongoing"]` = returns `true` if either the *start* or *end date* is in the future.
