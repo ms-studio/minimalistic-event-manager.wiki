@@ -135,6 +135,24 @@ Or if you want your dates localized, use this one:
 
 http://codex.wordpress.org/Function_Reference/date_i18n
 
+### Example: display the time only
+
+Let's imagine that you want to display *only the time*, such as: `9:30 PM`.
+
+The `mem_date_processing()` doesn't offer that as a preset, so let's build it with the `date()` function. 
+
+In the code example above, you would change this line:
+
+```php
+echo $mem_date["date"];
+```
+
+into this:
+
+```php
+echo date( 'g:i A', $mem_date["start-unix"] );
+```
+
 ## Notes and references
 
 The `get_post_meta` function is [documented in the Codex](http://codex.wordpress.org/Function_Reference/get_post_meta).
