@@ -153,6 +153,34 @@ into this:
 echo date( 'g:i A', $mem_date["start-unix"] );
 ```
 
+Caveats: 
+
+- The line above shows only the time of the start date, not the end date.
+- The example above doesn't test if the time information has been entered.
+
+A simple way to check if time information has been entered, is to test for the string length of the "ISO" date representation:
+
+```php
+if ( strlen($mem_date["start-iso"]) > 10 ) {
+ echo date( 'g:i A', $mem_date["start-unix"] );
+}
+```
+
+### Example: show only current and future events
+
+If we want to limit the date display to future and current events, we can use a conditional:
+
+```php
+if ( $mem_date["is-future"] === true ) {
+ echo $mem_date["date"];
+}
+```
+
+The `mem_date_processing()` includes two keys that you can use:
+
+- `$mem_date["is-future"]` = returns `true` if the *start date* is in the future.
+- `$mem_date["is-ongoing"]` = returns `true` if either the *start* or *end date* is in the future.
+
 ## Notes and references
 
 The `get_post_meta` function is [documented in the Codex](http://codex.wordpress.org/Function_Reference/get_post_meta).
