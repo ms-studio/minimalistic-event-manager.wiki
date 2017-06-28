@@ -166,7 +166,7 @@ if ( strlen($mem_date["start-iso"]) > 10 ) {
 }
 ```
 
-### Example: show only current and future events
+### Example: show only current and future events
 
 If we want to limit the date display to future and current events, we can use a conditional:
 
