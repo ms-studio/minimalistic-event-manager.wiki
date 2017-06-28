@@ -135,7 +135,7 @@ Or if you want your dates localized, use this one:
 
 http://codex.wordpress.org/Function_Reference/date_i18n
 
-### Example: display the time only
+### Example: display the time only
 
 Let's imagine that you want to display *only the time*, such as: `9:30 PM`.
 
