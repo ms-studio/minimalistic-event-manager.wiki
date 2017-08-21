@@ -21,7 +21,7 @@ The following keys are returned by the array (let's assume in this example that 
 
 This function is typically used if you want to query for some events relative to the current date.
 
-## mem_date_processing()
+## mem_date_processing()
 
 This function can help you to create a human-readable format of the event date. It takes care of many different possibilities: event without end date, event with end date, start and end date happening on different years, different months, different years... It also accomodates the fact that dates can be fuzzy (day and month information not being mandatory).
 
