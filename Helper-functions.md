@@ -21,6 +21,10 @@ The following keys are returned by the array (let's assume in this example that 
 
 This function is typically used if you want to query for some events relative to the current date.
 
+#### Example 1
+
+In this example, we query for upcoming events, starting from yesterday.
+
 ```php
 if (function_exists('mem_date_of_today')) {
   $prefix_date_of_today = mem_date_of_today();
@@ -41,9 +45,11 @@ if (!empty($prefix_date_of_today)) {
 }
 ```
 
-[Here is a more complete example in a custom WordPress theme](https://github.com/cave12/cave12-wp/blob/7ca5933c7bd48f1650eca57dc6d999ff30543845/inc/mini-calendar.php).
+[Here is a more complete example of the same code](https://github.com/cave12/cave12-wp/blob/7ca5933c7bd48f1650eca57dc6d999ff30543845/inc/mini-calendar.php), used in a custom WordPress theme.
 
-Advanced example, where it is used to exclude future events by filtering an array:
+#### Example 2
+
+Advanced example, where the current date is used to exclude events from the far future, by filtering an array:
 
 ```php
 // Remove events that are more than 30 days away.
