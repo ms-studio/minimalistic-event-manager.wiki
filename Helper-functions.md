@@ -21,6 +21,28 @@ The following keys are returned by the array (let's assume in this example that 
 
 This function is typically used if you want to query for some events relative to the current date.
 
+```php
+if (function_exists('mem_date_of_today')) {
+  $prefix_date_of_today = mem_date_of_today();
+}
+if (!empty($prefix_date_of_today)) {
+  $prefix_unix_yesterday = ( $prefix_date_of_today["unix"] - DAY_IN_SECONDS );
+  $prefix_date_yesterday = date_i18n( "Y-m-d", $prefix_unix_yesterday);
+  // The Query			
+  $prefix_events_query = new WP_Query( array(
+    'posts_per_page' => 25,
+    'meta_key'       => '_mem_start_date',
+    'meta_value'     => $prefix_date_yesterday,
+    'meta_compare'   => '>=',
+    'orderby'        => 'meta_value',
+    'order'          => 'ASC',
+    'cat'            => '10,12,13', 
+  ) ); 
+}
+```
+
+[Here is a more complete example in a custom WordPress theme](https://github.com/cave12/cave12-wp/blob/7ca5933c7bd48f1650eca57dc6d999ff30543845/inc/mini-calendar.php).
+
 Advanced example, where it is used to exclude future events by filtering an array:
 
 ```php
