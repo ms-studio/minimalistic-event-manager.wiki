@@ -21,6 +21,23 @@ The following keys are returned by the array (let's assume in this example that 
 
 This function is typically used if you want to query for some events relative to the current date.
 
+Advanced example, where it is used to exclude future events by filtering an array:
+
+```php
+// Remove events that are more than 30 days away.
+// Define limit:
+$future_limit = ( 30 * DAY_IN_SECONDS );
+$mem_today = mem_date_of_today();
+// Define limit in unix format
+$future_limit_unix = ( $mem_today["unix"] + $future_limit );
+
+// Filter $news_array, which is holding an array of events.
+$news_array = array_filter( $news_array, 
+  function($i) use ($future_limit_unix) { 
+    return $i['start-date-unix'] <= $future_limit_unix; 
+});
+```
+
 ## mem_date_processing()
 
 This function can help you to create a human-readable format of the event date. It takes care of many different possibilities: event without end date, event with end date, start and end date happening on different years, different months, different years... It also accomodates the fact that dates can be fuzzy (day and month information not being mandatory).
