@@ -68,7 +68,7 @@ $news_array = array_filter( $news_array,
 
 ## mem_date_processing()
 
-This function can help you to create a human-readable format of the event date. It takes care of many different possibilities: event without end date, event with end date, start and end date happening on different years, different months, different years... It also accomodates the fact that dates can be fuzzy (day and month information not being mandatory).
+This function can help you to **create a human-readable format of the event date**. It takes care of many different possibilities: event _without_ end date, event _with_ end date, start and end date happening on different days, different months, different years... It also accommodates the fact that dates can be **fuzzy** (day and month information not being mandatory).
 
 The function - [you can look at the code here](https://github.com/ms-studio/minimalistic-event-manager/blob/master/functions/date-function.php#L54) - returns an array holding a number of keys:
 
