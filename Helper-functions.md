@@ -86,4 +86,6 @@ The function - [you can look at the code here](https://github.com/ms-studio/mini
 * "is-future" => $event_is_future, // true or false
 * "is-ongoing" => $event_is_ongoing // true or false
 
+Here is a visual display of the conditional structure:
 
+![schematic display of conditional structure](https://ms-studio.net/img/mem/mem-processing-vertical.png)
