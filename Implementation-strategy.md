@@ -35,6 +35,8 @@ function mem_category_order( $query ) {
 add_filter( 'pre_get_posts', 'mem_category_order' );
 ```
 
+If this fits your use case, you can [use this code](https://gist.github.com/ms-studio/b3919690c95daaa1503ea9a949a0767d) as a simple custom plugin.
+
 ### Option 2 : the complicated case
 
 For **option 2**, this is a deep change and forces you to take some other decisions:
