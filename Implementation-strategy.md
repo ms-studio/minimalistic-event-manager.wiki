@@ -19,6 +19,24 @@ How should the **listing order** of the archives be affected? Should the order b
 - **Option 1:** you can keep the standard WP way, listing your posts by publication date.
 - **Option 2:** you have to change the listing order, so that you use the event date instead.
 
+### Option 1 : the simple case
+
+For option 1, the solution is quite simple: you can override the archive query and include the parameter for the date field. Here is a piece of PHP code that you could use, if you want to apply that behaviour only for a category called "Events":
+
+```php
+function mem_category_order( $query ) {
+  if ( $query->is_category('events') ) {
+  
+  	$query->set( 'meta_key', '_mem_start_date');
+  	$query->set( 'orderby', 'meta_value');
+  
+  }
+}
+add_filter( 'pre_get_posts', 'mem_category_order' );
+```
+
+### Option 2 : the complicated case
+
 For **option 2**, this is a deep change and forces you to take some other decisions:
 
 How do you treat posts **without event date**?
